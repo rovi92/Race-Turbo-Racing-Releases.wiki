@@ -1,22 +1,12 @@
-# 🏁 Wiki di LapLens
+# 🏁 LapLens Wiki
 
-Benvenuto! LapLens usa una telecamera per rilevare le macchinine vicino al traguardo e gestire tempi e classifiche. Questa Wiki descrive la **beta 0.0.205**: alcune schermate e funzioni possono cambiare.
+LapLens is a Windows application for timing miniature races with a camera. These guides describe the **0.0.206 beta**; behavior may change as testing continues.
 
-La beta 0.0.205 mostra ancora il nome precedente nell'app; il nome LapLens sarà visibile in una versione successiva.
+## Choose your language / Scegli la lingua
 
-## Guide
+- **English:** [Installation](Installation) · [Camera and track](Camera-and-track) · [Drivers and cars](Drivers-and-cars) · [Sessions and races](Sessions-and-races) · [Results and updates](Results-and-updates) · [Troubleshooting](Troubleshooting)
+- **Italiano:** [Indice delle guide](Italiano)
 
-- [Installazione e primo avvio](Installazione-e-primo-avvio)
-- [Telecamera, pista e traguardo](Telecamera-pista-e-traguardo)
-- [Partecipanti e registrazione delle macchine](Partecipanti-e-macchine)
-- [Prove, qualifiche e gare](Sessioni-e-gare)
-- [Risultati e aggiornamenti](Risultati-e-aggiornamenti)
-- [Problemi frequenti e diagnostica](Problemi-e-diagnostica)
+Before racing, test detection and lap counting with your own camera and track. The application currently requires **2 to 8 participants** to finish setup.
 
-## La prima prova
-
-Installa l'app, collega una telecamera e scegli **Nuova gara**. Segui la configurazione guidata, registra una macchina per ogni partecipante e svolgi qualche passaggio di prova. La versione attuale richiede da **2 a 8 partecipanti** per completare la configurazione.
-
-Il riconoscimento dipende da immagini, luce, velocità, dimensione delle macchine e pista. Prova la configurazione sul tuo circuito prima di una gara.
-
-Hai trovato un problema? Apri una [segnalazione](https://github.com/rovi92/Race-Turbo-Racing-Releases/issues), indicando versione, telecamera, passaggi e risultato osservato.
+For feedback and problems, open an [issue](https://github.com/rovi92/Race-Turbo-Racing-Releases/issues). Check videos and diagnostic files for personal information before posting them publicly.
