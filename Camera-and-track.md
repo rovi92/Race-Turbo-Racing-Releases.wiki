@@ -2,7 +2,7 @@
 
 [Italiano](Telecamera-pista-e-traguardo) · [Wiki home](Home)
 
-Mount the camera securely above the finish-line area, with enough track visible before and after the line. Use even lighting and avoid reflections, hands and moving shadows. Ensure cars are large enough to be distinguishable in the image.
+Mount a Full HD 1080p camera securely, approximately **30 cm above the track**, with the finish line and enough track visible before and after it. The reference setup calls for at least **30 FPS actually processed** by the app: check this in the detections view during passes. Use even lighting and avoid reflections, hands and moving shadows. Height may need adjustment for the lens and circuit; ensure cars are large enough to be distinguishable in the image.
 
 1. Choose **New race**, enter a name and continue.
 2. Search for and select your camera, then start the preview.

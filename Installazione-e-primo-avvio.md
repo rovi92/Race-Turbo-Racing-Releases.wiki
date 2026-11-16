@@ -3,10 +3,15 @@
 ## Cosa serve
 
 - Windows a 64 bit e una telecamera riconosciuta dal sistema.
-- Una pista con il traguardo ben visibile e un supporto stabile per la telecamera.
+- Telecamera con qualità **Full HD 1080p (1920 × 1080)** e almeno **30 FPS effettivamente elaborati** dall'app durante la prova.
+- Un supporto rigido per fissare la telecamera indicativamente a **30 cm dalla pista**, con il traguardo e la zona utile ben visibili.
 - Da 2 a 8 partecipanti con una macchina per ciascuno.
 
-Il runtime .NET necessario è incluso nell'installer. La risoluzione nominale della telecamera non garantisce da sola un buon riconoscimento: verifica l'immagine e gli FPS effettivi nell'app.
+LapLens è pensato per macchinine in scala **1:76 e 1:64**. Altre scale possono essere provate, ma non sono l'obiettivo della configurazione di riferimento e il loro funzionamento non è garantito.
+
+Il runtime .NET necessario è incluso nell'installer. CPU, RAM e GPU minime non sono ancora state stabilite con prove sufficienti. La risoluzione e gli FPS dichiarati dalla telecamera non garantiscono la stessa frequenza elaborata dal computer: verifica immagine e FPS in **Vedi rilevazioni**, anche durante i passaggi delle auto. Se la camera arriva a 30 FPS ma l'app ne elabora meno, il requisito non è soddisfatto.
+
+I 30 cm sono l'altezza di riferimento per preparare la ripresa e disegnare la ROI, non una garanzia universale: inquadratura, ottica, luce, dimensioni della pista e velocità delle auto possono richiedere aggiustamenti e prove.
 
 ## Installa
 

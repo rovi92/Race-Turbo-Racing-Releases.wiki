@@ -5,10 +5,15 @@
 ## Requirements
 
 - 64-bit Windows and a camera recognized by Windows.
-- A stable camera mount and a clear view of the finish line.
+- A **Full HD 1080p (1920 × 1080)** camera and at least **30 FPS actually processed** by the app during testing.
+- A rigid camera mount positioned approximately **30 cm above the track**, with a clear view of the finish line and detection area.
 - **2 to 8 participants**, each with a registered car.
 
-The .NET runtime is included in the installer. Check actual frame rate and picture quality in the app; a camera's advertised resolution or frame rate alone does not guarantee recognition.
+LapLens is designed for **1:76 and 1:64 scale** cars. Other scales may be tried, but are outside the reference setup and are not guaranteed to work.
+
+The .NET runtime is included in the installer. Minimum CPU, RAM and GPU specifications have not yet been established through sufficient testing. The camera's advertised resolution and FPS do not guarantee that the computer processes the same number of frames: check the image and processed FPS in the detections view, including while cars pass. A camera delivering 30 FPS does not meet the requirement if the app processes fewer than 30 FPS.
+
+The 30 cm height is a reference for framing and drawing the ROI, not a universal guarantee. Lens, lighting, track dimensions and car speed may require adjustments and testing.
 
 ## Install
 

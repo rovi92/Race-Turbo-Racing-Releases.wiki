@@ -2,7 +2,7 @@
 
 ## Prepara la ripresa
 
-Fissa la telecamera in modo che inquadri la pista dall'alto, includendo il traguardo e spazio sufficiente prima e dopo il passaggio. Usa luce uniforme ed evita riflessi, mani e ombre mobili. Le esigenze cambiano con la camera e il circuito: controlla che le auto siano riconoscibili nell'immagine.
+Usa una telecamera Full HD 1080p fissata stabilmente, indicativamente a **30 cm dalla pista**, in modo che inquadri il traguardo e spazio sufficiente prima e dopo il passaggio. Per la configurazione di riferimento servono almeno **30 FPS effettivamente elaborati** dall'app: controllali in **Vedi rilevazioni** durante i passaggi. Usa luce uniforme ed evita riflessi, mani e ombre mobili. L'altezza può richiedere aggiustamenti secondo ottica e circuito: controlla che le auto siano riconoscibili nell'immagine.
 
 1. Dalla Home scegli **Nuova gara**, inserisci il nome e continua.
 2. Cerca e seleziona la telecamera, quindi avvia l'anteprima.
