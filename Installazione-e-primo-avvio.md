@@ -13,7 +13,9 @@ Il runtime .NET necessario è incluso nell'installer. La risoluzione nominale de
 1. Apri la [release 0.0.205 beta](https://github.com/rovi92/Race-Turbo-Racing-Releases/releases/tag/v0.0.205) e scarica l'installer Windows x64.
 2. Chiudi eventuali copie aperte dell'app e avvia l'installer.
 3. Scegli la cartella e, se lo desideri, crea l'icona sul desktop.
-4. Avvia Race Turbo Racing e collega la telecamera.
+4. Avvia LapLens e collega la telecamera.
+
+La 0.0.205 è precedente al cambio di nome e nell'installer e nell'app mostra ancora il nome originale.
 
 L'installer non è firmato Authenticode: Windows potrebbe indicare un editore sconosciuto. Scarica l'installer dalla pagina ufficiale indicata sopra.
 

@@ -1,6 +1,8 @@
-# 🏁 Wiki di Race Turbo Racing
+# 🏁 Wiki di LapLens
 
-Benvenuto! Race Turbo Racing usa una telecamera per rilevare le macchinine vicino al traguardo e gestire tempi e classifiche. Questa Wiki descrive la **beta 0.0.205**: alcune schermate e funzioni possono cambiare.
+Benvenuto! LapLens usa una telecamera per rilevare le macchinine vicino al traguardo e gestire tempi e classifiche. Questa Wiki descrive la **beta 0.0.205**: alcune schermate e funzioni possono cambiare.
+
+La beta 0.0.205 mostra ancora il nome precedente nell'app; il nome LapLens sarà visibile in una versione successiva.
 
 ## Guide
 
